@@ -1,0 +1,42 @@
+.saludo-card {
+  background: #1e1e1e;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+  margin-top: 16px;
+  width: 90%;
+  max-width: 520px;
+}
+
+.saludo-input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #444;
+  background: #2a2a2a;
+  color: #fff;
+  outline: none;
+}
+
+.saludo-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.clear-btn {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: #e74c3c;
+  color: #fff;
+}
+
+.clear-btn:hover {
+  background: #c0392b;
+}
+
+

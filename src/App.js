@@ -1,22 +1,19 @@
 import logo from './logo.svg';
 import './App.css';
+import Saludo from './Saludo';
+import Contador from './Contador';
+import SaludoPersonalizado from './SaludoPersonalizado';
 
 function App() {
   return (
     <div className="App">
       <header className="App-header">
         <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
+        <Saludo nombre="Ana" />
+        <Saludo nombre="Luis" />
+        <Saludo nombre="María" />
+        <Contador />
+        <SaludoPersonalizado />
       </header>
     </div>
   );
